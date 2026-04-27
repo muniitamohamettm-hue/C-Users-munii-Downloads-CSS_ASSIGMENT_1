@@ -1,0 +1,43 @@
+/* Element Selector */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* ID Selector - Background Image requirement */
+#background-page {
+    background-image: url("images/sports.jpg");
+    background-size: cover;
+    color: white;
+}
+
+/* Class Selector - Gradient Background requirement */
+.gradient-page {
+    min-height: 100vh;
+}
+
+/* Group Selector */
+h1, h2, h3 {
+    color:black;
+    background-color: rgb(93, 125, 93);
+}
+
+/* Descendant Selector */
+nav a img {
+    width: 120px;
+    height: auto;
+    margin: auto;
+    border: 2px solid transparent;
+}
+
+nav a img:hover {
+    border: 2px solid #333;
+}
+
+.content-area {
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+}
